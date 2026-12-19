@@ -1,0 +1,9 @@
+A zero-dimensional box model code with a particle-based microphysics scheme. 
+
+The computational particles are initialized and sampled from an input size-distribution. The initialization options include (a) a method following Dziekan and Pawlowska (2017) and (b) the uniform random sampling method following Shima et al. (2020).
+
+It currently includes:
+
+Stochastic coalescence with --  (a) five options for the coalescence method: standard stochastic one-to-one AON, AON SDM, AIM/LSAIM, and deterministic SDM; (b) options for a fixed probability kernel,  Long's kernel, and Hall's kernel. See Morrison et al. JAS, 2024 (https://doi.org/10.1175/JAS-D-23-0132.1) for details. 
+
+Drop breakup schemes based on Low & List (1982), McFarquhar (2004), and Straub et al. (2010) with two options for representing fragments -- (a) All Mode Sampling; (b) Single Mode Sampling ( based on de Jong et al. (GMD, 2023))
